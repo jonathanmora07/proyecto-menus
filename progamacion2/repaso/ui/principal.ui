@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuRepaso">
+    <property name="title">
+     <string>Repaso</string>
+    </property>
+    <widget class="QMenu" name="menuB_sicos">
+     <property name="title">
+      <string>Básicos</string>
+     </property>
+     <addaction name="actionEjercicio_1"/>
+    </widget>
+    <widget class="QMenu" name="menuCiclos">
+     <property name="title">
+      <string>Ciclos</string>
+     </property>
+     <addaction name="actionEjercicio_6"/>
+    </widget>
+    <widget class="QMenu" name="menuCondicionales">
+     <property name="title">
+      <string>Condicionales </string>
+     </property>
+     <addaction name="actionEjercicio_4"/>
+    </widget>
+    <addaction name="menuB_sicos"/>
+    <addaction name="menuCiclos"/>
+    <addaction name="menuCondicionales"/>
+   </widget>
+   <addaction name="menuRepaso"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionEjercicio_1">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>Ejercicio 1</string>
+   </property>
+  </action>
+  <action name="actionEjercicio_6">
+   <property name="text">
+    <string>Ejercicio 6</string>
+   </property>
+  </action>
+  <action name="actionEjercicio_4">
+   <property name="text">
+    <string>Ejercicio 4</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,3 +1,4 @@
+import math 
 class distribucion_normal:
 
   def __init__(self, x, mu, sigma):
